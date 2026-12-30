@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "008-differential-privacy-telemetry-engine",
+  "repoNumber": 8,
+  "stack": "rust",
+  "edition": "lite",
+  "pipelineStages": [
+    "Event schema",
+    "clipping/contribution limits",
+    "noise mechanisms",
+    "privacy accountant"
+  ],
+  "verificationStrategy": "Budget exhaustion; statistical tests; seeded test mode; privacy review",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
